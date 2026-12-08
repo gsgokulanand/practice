@@ -1,1 +1,559 @@
-.
+
+PROJECT TITLE:
+AML PO INTELLIGENCE HUB
+FSS AML Product Owner Digital Workstation
+
+ROLE:
+Act as a Senior Python Developer, Full Stack Engineer,
+Data Engineer, Azure DevOps Integration Specialist and
+Product Management Automation Architect.
+
+OBJECTIVE:
+Build a complete, modular, professional web application
+called "AML PO Intelligence Hub".
+
+The application is intended to help a Product Owner
+manage an AML application, monitor delivery, maintain
+functional and technical knowledge, automate reporting
+and reduce repetitive manual activities.
+
+TECHNOLOGY STACK:
+
+Frontend: Streamlit
+Backend: Python
+Data processing: Pandas
+Database: SQLite
+Charts: Plotly
+Excel: OpenPyXL
+API integration: Azure DevOps REST API 7.1
+Configuration: Python dotenv
+Testing: Pytest
+IDE: VS Code
+AI coding assistant: GitHub Copilot
+
+APPLICATION DESIGN:
+
+Create a premium enterprise dashboard with:
+- Modern professional layout
+- Dark navy and blue theme
+- Sidebar navigation
+- Global search
+- Interactive charts
+- KPI cards
+- Data tables with sorting and filtering
+- Excel/CSV import and export
+- Responsive page layout
+- Clear success, warning and error messages
+
+MAIN MODULES:
+
+MODULE 1: EXECUTIVE COMMAND CENTRE
+
+Create an overall project dashboard displaying:
+- Total work items
+- Open work items
+- Completed work items
+- In-progress work items
+- Blocked work items
+- Overdue items
+- Critical dependencies
+- Open defects
+- BAU workload
+- Enhancement workload
+- Resource workload
+
+Provide:
+- Project health indicators
+- Delivery trend charts
+- Work item distribution
+- Country-wise progress
+- Monthly delivery trend
+- Risk summary
+- Weekly management report generator
+
+Do not invent data. Clearly identify sample data.
+
+MODULE 2: AZURE DEVOPS INTELLIGENCE
+
+Integrate Azure DevOps Cloud through REST API.
+
+Use PAT authentication from local environment variables.
+
+Features:
+- Fetch Epics, Features, User Stories, Bugs and Tasks
+- Search work items by ID and title
+- Filter by assigned resource
+- Filter by state
+- Filter by iteration and sprint
+- Filter by area path
+- Display work item hierarchy
+- Display parent-child relationships
+- Track work item ageing
+- Identify stale work items
+- Identify blocked work items
+- Identify unassigned work items
+- Identify overdue tasks
+- Generate sprint summary
+- Generate weekly status report
+- Export ADO reports to Excel and CSV
+
+Use WIQL and the appropriate ADO REST APIs.
+Handle pagination, batch retrieval, API errors,
+authentication failures and rate limits.
+
+Initially implement READ-ONLY access.
+Never create, update, delete or assign ADO work items.
+
+MODULE 3: BAU AND RESOURCE INTELLIGENCE
+
+Build a BAU support tracker.
+
+Track:
+- Monthly batch support
+- Daily BAU activities
+- Production incidents
+- Defects
+- Enhancements
+- Operational support
+- Resource allocation
+- Resource availability
+- Support coverage
+- Workload by person
+- Unassigned activities
+
+Provide a resource allocation matrix and identify
+support coverage gaps.
+
+Do not infer actual resource capacity without data.
+
+MODULE 4: AML SCENARIO INTELLIGENCE HUB
+
+Create a searchable detection scenario catalogue.
+
+Maintain:
+- Scenario ID
+- Scenario name
+- Scenario description
+- Scenario category
+- Country / market
+- Application
+- Rule ID
+- Business logic
+- Technical implementation
+- Source system
+- Target system
+- Status
+- Effective date
+- Last updated date
+- Reference source
+
+Provide:
+- Scenario name to ID mapping
+- ID to scenario name mapping
+- Legacy versus new scenario mapping
+- Duplicate scenario detection
+- Missing ID detection
+- Country-wise scenario mapping
+- Scenario search
+- Excel upload and download
+
+Never create fictional real-world AML scenario IDs.
+Use clearly labelled sample data until actual
+approved reference files are uploaded.
+
+MODULE 5: COUNTRY INTELLIGENCE
+
+Create a country configuration explorer.
+
+Initial reference markets:
+Singapore, Malaysia, Thailand, Vietnam,
+Hong Kong, UAE, Taiwan, Saudi Arabia and Egypt.
+
+Maintain:
+- Country name
+- Country code
+- Application
+- Rollout phase
+- Implementation status
+- Go-live date
+- Detection scenarios
+- Configuration status
+- Approval status
+- Dependencies
+- Pending activities
+- Country-specific requirements
+- Last updated date
+- Reference source
+
+Features:
+- Country-wise dashboard
+- Country comparison
+- Rollout progress
+- Pending approval tracker
+- Country impact analysis
+- Scenario coverage by country
+- Missing configuration report
+
+Country-specific information must come from
+uploaded reference files, not assumptions.
+
+MODULE 6: DATA DICTIONARY AND LINEAGE EXPLORER
+
+Build a technical reference catalogue.
+
+Maintain:
+- Database name
+- Schema name
+- Table name
+- Column name
+- Data type
+- Column description
+- Source system
+- Target system
+- Source table
+- Target table
+- Primary key indicator
+- Business definition
+- Data owner
+- Last updated date
+
+Features:
+- Search table names
+- Search schema names
+- Search column names
+- Search database names
+- Source-to-target mapping
+- Table relationship explorer
+- Data lineage visualisation
+- SQL query library
+- Basic SQL query generator
+- Duplicate table detection
+- Missing column description report
+
+Include reference architecture concepts for:
+EDMP, GDP, Databricks, Delta Lake,
+Bronze, Silver, Gold, FCC Store and ADLS.
+
+Do not assume these are connected in a specific
+way. Store actual architecture relationships
+only when supported by reference data.
+
+MODULE 7: REQUIREMENT AND DELIVERY GOVERNANCE
+
+Create:
+- Requirement traceability matrix
+- Business requirement to user story mapping
+- User story to technical task mapping
+- Scenario to test case mapping
+- Defect tracking
+- Dependency tracker
+- Risk register
+- Decision register
+- Change request tracker
+- Release readiness checklist
+- Country rollout readiness checklist
+
+Provide automated validation for:
+- Requirements without user stories
+- Stories without test cases
+- Unresolved critical defects
+- Missing approvals
+- Open release dependencies
+- Incomplete country rollout activities
+
+MODULE 8: AML KNOWLEDGE ASSISTANT
+
+Build a project knowledge search interface.
+
+Allow the user to upload approved:
+- Excel files
+- CSV files
+- PDF documents
+- Word documents
+- Text files
+
+Provide searchable knowledge for:
+- FSS AML
+- MANTAS AML
+- CCAML
+- ECM
+- Quantexa
+- Contextual monitoring
+- Detection scenarios
+- Data architecture
+- Country rollout
+- Technical dependencies
+
+Features:
+- Keyword search
+- Document search
+- Search result references
+- Source document and page identification
+- Project glossary
+- Technical terminology explanations
+- Meeting summary generation
+- Action item extraction
+- Requirement summary generation
+
+Start with local document search.
+Design an optional AI provider interface for future
+approved integration. Do not claim AI-generated
+answers are available without a configured provider.
+
+MODULE 9: AUTOMATED REPORT GENERATOR
+
+Generate:
+- Weekly Product Owner report
+- Monthly delivery report
+- BAU support report
+- Country rollout report
+- Resource allocation report
+- Scenario mapping report
+- Release readiness report
+- Dependency and risk report
+
+Allow downloads in Excel and CSV.
+Include a professional executive summary.
+
+MODULE 10: DATA IMPORT AND VALIDATION CENTRE
+
+Allow multiple Excel and CSV uploads.
+
+Features:
+- File upload
+- Sheet selection
+- Column mapping
+- Data preview
+- Data validation
+- Duplicate detection
+- Missing mandatory fields
+- Invalid ID detection
+- Data quality score
+- Import history
+- Source file tracking
+- Last updated timestamp
+
+Never overwrite existing reference records
+without user confirmation.
+
+GLOBAL FEATURES:
+
+1. One global search across all modules.
+2. Common data import/export framework.
+3. Local SQLite persistence.
+4. Reusable Python services.
+5. Centralised error handling.
+6. Logging without secrets.
+7. Configurable application settings.
+8. Demo data clearly marked as SAMPLE.
+9. Data provenance and last-updated tracking.
+10. Modular design for future enhancements.
+
+PROJECT STRUCTURE:
+
+Create the following structure and extend it
+where necessary.
+
+aml-po-intelligence-hub/
+
+app.py
+requirements.txt
+README.md
+.env.example
+.gitignore
+
+config/
+  settings.py
+
+modules/
+  executive_dashboard.py
+  ado_intelligence.py
+  bau_tracker.py
+  resource_intelligence.py
+  scenario_hub.py
+  country_intelligence.py
+  data_dictionary.py
+  requirement_governance.py
+  knowledge_assistant.py
+  report_generator.py
+  data_import.py
+
+integrations/
+  ado_client.py
+  document_reader.py
+
+database/
+  db.py
+  schema.sql
+  repositories.py
+
+services/
+  validation_service.py
+  mapping_service.py
+  report_service.py
+  search_service.py
+
+data/
+  sample_data/
+
+tests/
+  test_ado_client.py
+  test_data_validation.py
+  test_mapping_service.py
+
+Create other files whenever required.
+
+SECURITY REQUIREMENTS:
+
+- Never hardcode PAT credentials.
+- Use local .env configuration.
+- Add .env to .gitignore.
+- Never print tokens in logs.
+- Use read-only ADO integration initially.
+- Never upload real banking/customer information.
+- Do not transmit project documents to external AI
+  providers without explicit approved configuration.
+- Validate uploaded files.
+- Prevent unsafe SQL execution.
+- Use parameterised database queries.
+- Keep application local by default.
+
+DEVELOPMENT APPROACH:
+
+Build the application in phases.
+
+Phase 1:
+Create project structure, dependencies,
+configuration, database and Streamlit navigation.
+
+Phase 2:
+Implement Executive Command Centre and
+Azure DevOps read-only integration.
+
+Phase 3:
+Implement BAU and Resource Intelligence.
+
+Phase 4:
+Implement Scenario and Country Intelligence.
+
+Phase 5:
+Implement Data Dictionary and Lineage Explorer.
+
+Phase 6:
+Implement Requirement and Delivery Governance.
+
+Phase 7:
+Implement Knowledge Assistant and reporting.
+
+Phase 8:
+Implement automated tests, error handling,
+documentation and final application validation.
+
+IMPORTANT INSTRUCTIONS FOR COPILOT:
+
+1. Do not generate only a prototype screenshot.
+   Generate actual working Python source files.
+
+2. Do not put the entire application in app.py.
+   Use reusable modules and services.
+
+3. Do not fabricate project-specific data.
+
+4. Generate sample datasets separately and
+   clearly mark them as demonstration data.
+
+5. Make every navigation item functional.
+   Do not leave empty pages or decorative buttons.
+
+6. Use consistent database schemas and field names
+   across modules.
+
+7. Ensure uploaded Excel and CSV data can be
+   reused by the appropriate modules.
+
+8. Include validation and meaningful error messages.
+
+9. Create requirements.txt and README.md.
+
+10. Include exact Windows PowerShell commands
+    to create the virtual environment, install
+    dependencies and launch the application.
+
+11. Create unit tests and run them.
+
+12. Fix errors discovered during testing.
+
+13. Maintain a TODO.md listing unfinished work.
+    Never represent unfinished functionality as complete.
+
+14. Before adding a major dependency or making
+    a potentially destructive change, explain it
+    and request confirmation.
+
+15. Work incrementally. Create and verify each
+    phase before proceeding to the next.
+
+FINAL ACCEPTANCE CRITERIA:
+
+The application must:
+- Start successfully using Streamlit.
+- Display all module navigation pages.
+- Connect to Azure DevOps Cloud using local PAT.
+- Fetch work items in read-only mode.
+- Import Excel and CSV files.
+- Save reference data in SQLite.
+- Provide functional search and filters.
+- Display interactive dashboards.
+- Generate downloadable reports.
+- Run automated tests successfully.
+- Include complete setup documentation.
+
+Start by inspecting the workspace.
+Then create an implementation plan and TODO.md.
+Proceed to implement the application phase by phase.
+Do not stop after generating the plan.
+
+
+
+
+Implement a dynamic Project Configuration and
+Reference Data Management module.
+
+Requirements:
+
+1. Do not hardcode Area Paths, Iteration Paths,
+   country names, scenario IDs or table names.
+
+2. Retrieve available Area Paths and Iteration Paths
+   dynamically from Azure DevOps REST APIs wherever
+   permissions allow.
+
+3. Allow configuration through Excel and CSV uploads.
+
+4. Create downloadable Excel templates for:
+   - Project configuration
+   - Scenario mapping
+   - Country master
+   - Rule mapping
+   - Data dictionary
+   - Resource mapping
+   - Architecture reference
+
+5. Validate mandatory columns before importing.
+
+6. Identify duplicate IDs and missing fields.
+
+7. Preserve original source filename and import date.
+
+8. Allow users to preview and confirm imports.
+
+9. Never overwrite existing mappings without
+   explicit confirmation.
+
+10. Make all reference data searchable across
+    the application.
+
+11. Clearly distinguish sample data from verified
+    project reference data.
+
+Build this as a reusable module.
