@@ -1,1 +1,26 @@
 
+
+aml-po-intelligence-hub/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+│
+├── config/
+│   ├── project_configuration.xlsx
+│   └── settings.py
+│
+├── reference_data/
+│   ├── scenario_mapping.xlsx
+│   ├── country_master.xlsx
+│   ├── rule_mapping.xlsx
+│   ├── data_dictionary.xlsx
+│   ├── resource_mapping.xlsx
+│   ├── application_master.xlsx
+│   └── architecture_reference.xlsx
+│
+├── modules/
+├── integrations/
+├── database/
+├── services/
+└── tests/
